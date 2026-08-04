@@ -1,0 +1,25 @@
+Workflow:
+1. User enters two numbers (a, b)
+2. hcf(a, b) runs Euclidean algorithm:
+   - Repeat: replace (a, b) with (b, a % b) until b = 0
+   - Return a (the HCF)
+3. lcm(a, b) computes: a * b // hcf(a, b)
+4. Print HCF and LCM
+
+Dry Run Table (a=12, b=18):
+
++------+------+------+-------+---------+---------+
+| Step |  a   |  b   | a % b | new a   | new b   |
++------+------+------+-------+---------+---------+
+|  1   |  12  |  18  |  12   |  18     |  12     |
+|  2   |  18  |  12  |   6   |  12     |   6     |
+|  3   |  12  |   6  |   0   |   6     |   0     |
+|  4   |   6  |   0  |   -   | (stop)  | (stop)  |
++------+------+------+-------+---------+---------+
+
+hcf = 6
+lcm = 12 * 18 // 6 = 36
+
+Output:
+HCF: 6
+LCM: 36
